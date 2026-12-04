@@ -1,0 +1,1 @@
+import{c as r,d as l}from"./chunk-GGKY2HXJ.js";import{e as t,i as e}from"./chunk-37GJQ4LL.js";var o,s=t(()=>{l();o=class extends r{canOpenUrl(n){return e(this,null,function*(){return{value:!0}})}openUrl(n){return e(this,null,function*(){return window.open(n.url,"_blank"),{completed:!0}})}}});s();export{o as AppLauncherWeb};
