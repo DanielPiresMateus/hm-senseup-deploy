@@ -1,0 +1,1 @@
+import{a,b,c,d,e,f}from"./chunk-I5E7IBFB.js";import"./chunk-SB5K74BO.js";import"./chunk-2KCMKPQM.js";import"./chunk-37GJQ4LL.js";f();export{e as MENU_BACK_BUTTON_PRIORITY,d as OVERLAY_BACK_BUTTON_PRIORITY,b as blockHardwareBackButton,a as shouldUseCloseWatcher,c as startHardwareBackButton};

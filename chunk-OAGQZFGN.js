@@ -1,0 +1,1 @@
+import{b as r,e as p}from"./chunk-Q524NHRH.js";import{e}from"./chunk-37GJQ4LL.js";var o=e(()=>{"use strict"});var m,h=e(()=>{"use strict";p();o();m=r("Share",{web:()=>import("./chunk-OHNYI7UY.js").then(t=>new t.ShareWeb)})});export{m as a,h as b};
