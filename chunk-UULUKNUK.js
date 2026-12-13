@@ -1,0 +1,1 @@
+import{e as c,i as r}from"./chunk-37GJQ4LL.js";var a,s=c(()=>{"use strict";a=()=>{let e;return{lock:()=>r(null,null,function*(){let o=e,t;return e=new Promise(n=>t=n),o!==void 0&&(yield o),t})}}});export{a,s as b};

@@ -1,0 +1,1 @@
+import{b as r,e as t}from"./chunk-Q524NHRH.js";import{e}from"./chunk-37GJQ4LL.js";var p=e(()=>{"use strict"});var h,n=e(()=>{"use strict";t();p();h=r("AppLauncher",{web:()=>import("./chunk-LISDJQKV.js").then(o=>new o.AppLauncherWeb)})});export{h as a,n as b};
